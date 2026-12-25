@@ -161,7 +161,7 @@ cmd/test/ethereum
 
 **Note ! Memory compression on Windows 10/11**
 
-Windows 10/11 provide a _memory compression_ feature which makes available more RAM than what physically mounted at cost of extra CPU cycles to compress/decompress while accessing data. As MDBX is a memory mapped file this feature may impact overall performances. Is advisable to have memory compression off.
+Windows 10/11 provide a _memory compression_ feature which makes available more RAM than what physically mounted at cost of extra CPU cycles to compress/decompress while accessing data. As MDBX is a memory mapped file this feature may impact overall performances. It is advisable to have memory compression off.
 
 Use the following steps to detect/enable/disable memory compression:
 * Open a PowerShell prompt with Admin privileges
